@@ -1,0 +1,1 @@
+import{f as e}from"./pages-Daace_x9.js";import{r as t,v as n}from"./store-B2YLcAZH.js";var r=n();function i(){let{idCheckoutInvoice:n}=t();return n===null?null:(0,r.jsx)(e,{idInvoice:n})}export{i as component};
