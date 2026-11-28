@@ -1,0 +1,1 @@
+import{u as e}from"./pages-B9TACEc2.js";var t=e;export{t as component};

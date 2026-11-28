@@ -1,0 +1,1 @@
+import{f as e}from"./pages-B9TACEc2.js";import{r as t,w as n}from"./store-X-nKcx3A.js";var r=n();function i(){let{idAdminProduct:n}=t();return n===null?null:(0,r.jsx)(e,{idProduct:n},n)}export{i as component};

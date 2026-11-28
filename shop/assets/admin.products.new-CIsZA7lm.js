@@ -1,1 +1,0 @@
-import{s as e}from"./pages-Daace_x9.js";import{v as t}from"./store-B2YLcAZH.js";var n=t();function r(){return(0,n.jsx)(e,{idProduct:null})}export{r as component};

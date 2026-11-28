@@ -1,1 +1,0 @@
-import{u as e}from"./pages-Daace_x9.js";import{r as t,v as n}from"./store-B2YLcAZH.js";import{t as r}from"./index-00AZmej3.js";var i=n();function a(){let{idInvoice:n}=t(),{success:a}=r.useSearch();return n===null?null:(0,i.jsx)(e,{idInvoice:n,showSuccessBanner:a},n)}export{a as component};

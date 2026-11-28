@@ -1,0 +1,1 @@
+import{r as e}from"./layouts-hVLG_ugH.js";var t=e;export{t as component};

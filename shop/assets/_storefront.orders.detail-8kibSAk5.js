@@ -1,0 +1,1 @@
+import{h as e}from"./pages-B9TACEc2.js";import{r as t,w as n}from"./store-X-nKcx3A.js";import{t as r}from"./index-DzkCgqWa.js";var i=n();function a(){let{idInvoice:n}=t(),{success:a}=r.useSearch();return n===null?null:(0,i.jsx)(e,{idInvoice:n,showSuccessBanner:a},n)}export{a as component};
