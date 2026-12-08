@@ -1,0 +1,1 @@
+import{qt as e}from"./index-BZK2bfyR.js";var t={name:`letter-o`,size:24,node:[[`circle`,{cx:`12`,cy:`12`,r:`8`,key:`46899m`}]]};t.node;var n=e(t);export{t as __iconData,n as default};

@@ -1,1 +1,0 @@
-import{qt as e}from"./index-B-ydzblE.js";var t={name:`letter-h`,size:24,node:[[`path`,{d:`M18 20V4`,key:`o2hl4u`}],[`path`,{d:`M6 12h12`,key:`8npq4p`}],[`path`,{d:`M6 20V4`,key:`1w1bmo`}]],aliases:[`heading`]};t.node;var n=e(t);export{t as __iconData,n as default};
