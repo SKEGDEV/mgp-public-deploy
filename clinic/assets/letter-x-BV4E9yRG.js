@@ -1,0 +1,1 @@
+import{qt as e}from"./index-O_s5CZcn.js";var t={name:`letter-x`,size:24,node:[[`path`,{d:`M18 4 6 20`,key:`1bmua5`}],[`path`,{d:`m6 4 12 16`,key:`muct2p`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
