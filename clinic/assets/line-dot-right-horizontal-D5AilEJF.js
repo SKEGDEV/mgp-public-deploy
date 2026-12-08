@@ -1,1 +1,0 @@
-import{qt as e}from"./index-O_s5CZcn.js";var t={name:`line-dot-right-horizontal`,size:24,node:[[`path`,{d:`M3 12h12`,key:`2fpt2k`}],[`circle`,{cx:`18`,cy:`12`,r:`3`,key:`1kchzo`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
