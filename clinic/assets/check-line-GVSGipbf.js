@@ -1,1 +1,0 @@
-import{Zt as e}from"./index-BqAreCM6.js";var t={name:`check-line`,size:24,node:[[`path`,{d:`M20 4 9 15`,key:`tzh5zw`}],[`path`,{d:`M21 19H3`,key:`12649v`}],[`path`,{d:`m9 15-5-5`,key:`d5i1ca`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
