@@ -1,1 +1,0 @@
-import{qt as e}from"./index-BZK2bfyR.js";var t={name:`mountain`,size:24,node:[[`path`,{d:`m8 3 4 8 5-5 5 15H2z`,key:`11dvnv`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
