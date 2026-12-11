@@ -1,0 +1,1 @@
+import{r as e}from"./pages-DeWUWSnN.js";var t=e;export{t as component};
