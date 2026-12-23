@@ -1,0 +1,1 @@
+import{a as e}from"./pages-BIi0omlX.js";import{fn as t}from"./index-DAjMqjTz.js";var n=t(),r=()=>(0,n.jsx)(e,{specialtyCode:`GENERAL_MEDICINE`});export{r as component};
