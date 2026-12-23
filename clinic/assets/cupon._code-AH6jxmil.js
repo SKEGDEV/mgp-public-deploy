@@ -1,1 +1,0 @@
-import{t as e}from"./pages-CKXkEBP9.js";import{fn as t,t as n}from"./index-BmUuLiqD.js";var r=t(),i=function(){let{code:t}=n.useParams();return(0,r.jsx)(e,{code:t})};export{i as component};
