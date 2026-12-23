@@ -1,0 +1,1 @@
+import{cn as e}from"./index-Dh8uJD1o.js";var t={name:`chevron-up`,size:24,node:[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
