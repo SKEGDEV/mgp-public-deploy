@@ -1,1 +1,0 @@
-import{a as e}from"./pages-BjBAa9_4.js";import{fn as t}from"./index-Dh8uJD1o.js";var n=t(),r=()=>(0,n.jsx)(e,{specialtyCode:`OPHTHALMOLOGY`});export{r as component};
