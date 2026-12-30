@@ -1,0 +1,1 @@
+import{n as e}from"./pages-BdOttJfg.js";var t=e;export{t as component};
