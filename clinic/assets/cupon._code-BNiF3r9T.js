@@ -1,0 +1,1 @@
+import{t as e}from"./pages-CvElSuva.js";import{mn as t,t as n}from"./index-dABNoT3F.js";var r=t(),i=function(){let{code:t}=n.useParams();return(0,r.jsx)(e,{code:t})};export{i as component};

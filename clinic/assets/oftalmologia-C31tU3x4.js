@@ -1,0 +1,1 @@
+import{a as e}from"./pages-CvElSuva.js";import{mn as t}from"./index-dABNoT3F.js";var n=t(),r=()=>(0,n.jsx)(e,{specialtyCode:`OPHTHALMOLOGY`});export{r as component};
