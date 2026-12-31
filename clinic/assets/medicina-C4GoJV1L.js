@@ -1,1 +1,0 @@
-import{a as e}from"./pages-CvElSuva.js";import{mn as t}from"./index-dABNoT3F.js";var n=t(),r=()=>(0,n.jsx)(e,{specialtyCode:`GENERAL_MEDICINE`});export{r as component};

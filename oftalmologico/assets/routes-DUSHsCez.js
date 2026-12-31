@@ -1,0 +1,1 @@
+import{a as e}from"./pages-DAwybHZ_.js";var t=e;export{t as component};

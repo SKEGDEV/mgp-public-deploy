@@ -1,0 +1,1 @@
+import{t as e}from"./pages-DAwybHZ_.js";import{_n as t,t as n}from"./index-QCR4Lp2w.js";var r=t(),i=function(){let{code:t}=n.useParams();return(0,r.jsx)(e,{code:t})};export{i as component};
