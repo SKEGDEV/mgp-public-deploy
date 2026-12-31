@@ -1,0 +1,1 @@
+import{hn as e}from"./index-Ccb2s3b8.js";var t={name:`minus`,size:24,node:[[`path`,{d:`M5 12h14`,key:`1ays0h`}]]};t.node;var n=e(t);export{t as __iconData,n as default};
