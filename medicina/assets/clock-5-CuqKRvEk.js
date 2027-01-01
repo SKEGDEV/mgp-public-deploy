@@ -1,0 +1,1 @@
+import{hn as e}from"./index-B93QV4qR.js";var t={name:`clock-5`,size:24,node:[[`circle`,{cx:`12`,cy:`12`,r:`10`,key:`1mglay`}],[`path`,{d:`M12 6v6l2 4`,key:`1287s9`}]]};t.node;var n=e(t);export{t as __iconData,n as default};

@@ -1,0 +1,1 @@
+import{t as e}from"./pages-C9-5DLo9.js";import{t,yn as n}from"./index-j9z6sIQP.js";var r=n(),i=function(){let{code:n}=t.useParams();return(0,r.jsx)(e,{code:n})};export{i as component};
